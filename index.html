@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Juhi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1 class="title">Happy Birthday!</h1>
+            
+            <div class="photo-frame">
+                <img src="Rizzz.jpg" alt="Juhi">
+            </div>
+
+            <h2 class="name">Juhi!</h2>
+
+            <div id="birthday-cake" class="hidden">
+                <div class="cake">
+                    <div class="layer layer-top"></div>
+                    <div class="candle"><div class="flame"></div></div>
+                </div>
+            </div>
+
+            <button class="btn" onclick="celebrate()">Click for Surprise! ✨</button>
+
+            <div id="secret-message" class="hidden">
+                <hr>
+                <p class="final-text">Happy Birthday Juhi aur aapka Janamdin acha bane aur meri taraf se aapko bahut badhayia 🎂🥳</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
